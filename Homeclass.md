@@ -1,0 +1,2 @@
+1ª Versão do App em Flutter 
+O objetivo  do aplicativo educacional que será desenvolvido na linguagem flutter será  de oferecer  de maneira multidisciplinar atividades práticas que impulsionam o desenvolvimento do pensamento computacional e que possam ser realizadas pelos alunos com facilidade de maneira remota.
